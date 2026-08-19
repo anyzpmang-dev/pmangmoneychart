@@ -30,7 +30,7 @@
 
 **[피망머니상 종합 정보 가이드](https://www.pmangchart.com/)**
 
-**[피망머니 시세 · 피망칩 정보 확인하기](https://www.pmangchart.com/)**
+**[피망머니 시세 · 피망칩 정보 확인하기](https://www.pmangchart.com/price)**
 
 ---
 
